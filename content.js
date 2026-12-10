@@ -521,7 +521,7 @@
             });
             if (items.length === 0) {
                 var noMatch = document.createElement('li');
-                noMatch.textContent = 'No matches';
+                noMatch.textContent = 'No matches (0 of ' + saved.length + ')';
                 ul.appendChild(noMatch);
                 return;
             }
